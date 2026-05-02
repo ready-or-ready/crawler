@@ -1,0 +1,23 @@
+Stage1
+Branch_Admin
+(1) memo.txt 파일 생성
+(2) Branch_Jobkorea 와 Branch_Saramin 의 작업 결과를 병합
+
+Stage2
+Branch_Saramin
+(1) Code_Saramin.ipynb에 사람인 데이터분석 채용공고 수집을 위한 코드 작성
+(2) data_tmp 폴더 (생성), data_saramin.csv 생성
+
+Branch_Jobkorea
+(1) Code_Jobkorea.ipynb에 잡코리아 데이터분석 채용공고 수집을 위한 코드 작성
+(2) data_tmp 폴더에 data_jobkorea.csv 생성
+
+Stage3
+Branch_Admin
+(1) Stage2에서 작업한 ipynb 파일 브랜치 병합
+(2) data_tmp 폴더에 csv 파일들도 들어와 있어야 함
+
+Stage4
+(1) Branch_streamlit 분기
+(2) 크롤링 코드 파일을 참고하여, 채용공고 수집 기능을 가진 Streamlit.py 코드 파일 작성
+(3) 커밋 메시지 "Streamlit 생성"
